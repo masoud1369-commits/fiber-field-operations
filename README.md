@@ -1,2 +1,35 @@
-# fiber-field-operations
-Fiber field operations case study: explore territory coverage and building visit history on a fictional interactive map.
+# Fiber · Building visits and field coverage
+
+[فارسی](README.fa.md) · [Mobile screenshot](screens/mobile.png) · [Download demo](https://github.com/masoud1369-commits/fiber-field-operations/archive/HEAD.zip) · [Portfolio](https://github.com/masoud1369-commits/project-portfolio)
+
+A second visit to the same building is new work, but it does not increase the number of buildings reached.
+
+![Demo: a fictional street map with eight building markers and a visit history panel](screens/desktop.png)
+
+*The screenshot shows this independent Persian demo with fictional data. The original application and its records are private.*
+
+## What I built
+
+I built a map-based workflow with **JavaScript, MapLibre and Python**. Field staff select a building, record an outcome and return to its history. Managers can inspect territory coverage and follow-up work.
+
+The building is the stable record. Visits are separate events, so the latest outcome can drive the marker color without erasing earlier work. A territory filter changes the buildings in view, and coverage counts each visited building once.
+
+### Project architecture
+
+```mermaid
+flowchart LR
+    Area[Territory filter] --> Buildings[Buildings on map]
+    Buildings --> Selection[Selected building]
+    Selection --> Visits[Visit history]
+    Visits --> Current[Latest outcome]
+    Current --> Marker[Map marker]
+    Visits --> Coverage[Distinct buildings reached]
+```
+
+## Try the example
+
+Extract the ZIP and open [index.html](index.html) in a browser. The demo runs offline and resets on reload. Choose West (غرب), select building 11 and record a visit. Record a second visit. The history grows to two entries, but coverage remains three of four. Switch to East and back to inspect the first building again.
+
+[app.js](app.js) derives marker state and coverage from per-building histories. The demo uses a hand-drawn SVG and predefined zones in place of live map tiles, location services or customer addresses.
+
+[Browser logic](app.js) · [Styles](style.css) · [Masoud Moeini](https://github.com/masoud1369-commits)

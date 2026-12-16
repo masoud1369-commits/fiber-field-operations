@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عملیات میدانی فیبر</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div>
+<div class="identity"><span class="mark" dir="ltr">F</span>عملیات میدانی فیبر</div>
+<span class="brand" dir="ltr">FIBER  /  FIELD OPERATIONS</span><span class="pill">دموی تعاملی</span>
+</div></header>
+<main>
+<div class="title row"><div><h1>نقشهٔ بازدید ساختمان‌ها</h1><p>یک پلاک را انتخاب کنید و نتیجهٔ مراجعه را ثبت کنید.</p></div>
+<div class="controls"><button id="all">همهٔ محدوده‌ها</button><button id="west">غرب</button><button id="east">شرق</button></div></div>
+<div class="grid workspace">
+<section class="panel"><div class="row"><h2>محلهٔ نمونه</h2><span class="pill" id="count"></span></div>
+<div class="map" id="map">
+<svg viewBox="0 0 650 400" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
+<defs><pattern id="block" width="125" height="90" patternUnits="userSpaceOnUse">
+<rect width="125" height="90" fill="#f6f8f6"/><rect x="4" y="5" width="116" height="80" rx="6" fill="#e1e6e5"/>
+<path d="M12 16H47V48H12Z M56 16H105V38H56Z M55 48H105V72H55Z M12 55H47V72H12Z" fill="#cdd6d9"/></pattern></defs>
+<rect width="650" height="400" fill="url(#block)"/>
+<path d="M0 310Q220 303 290 390L0 400Z M380 12H487V78H380Z" fill="#addbb5"/>
+<path d="M0 181L650 181M300 0L360 400M0 36L95 0M490 400L650 284" stroke="white" stroke-width="18" fill="none"/>
+<path d="M0 181H650M300 0L360 400" stroke="#efc57d" fill="none" stroke-width="7"/>
+<path d="M12 15H282L336 385H12Z" fill="#279ade" fill-opacity=".1" stroke="#3184b7" stroke-width="2" stroke-dasharray="8 6"/>
+<path d="M320 15H638V385H375Z" fill="#8878e0" fill-opacity=".12" stroke="#6e5db5" stroke-width="2" stroke-dasharray="8 6"/>
+</svg></div>
+<div class="controls key"><span>بازدید نشده</span><span>پیگیری</span><span>تکمیل شده</span></div></section>
+<section class="panel"><small id="zone"></small><h2 id="building"></h2>
+<label>نتیجهٔ مراجعه<select id="result"><option value="1">نیاز به پیگیری</option><option value="2">تکمیل بازدید</option></select></label>
+<button class="primary" id="save">ثبت بازدید</button><div class="row"><h3>سابقهٔ مراجعه</h3><small id="visits" role="status"></small></div><ol id="history"></ol></section>
+</div>
+<footer>مسعود معینی · نمونهٔ مدیریت بازدید · تمام داده‌ها و نام‌های نمونه ساختگی هستند.</footer>
+</main>
+</body>
+</html>
