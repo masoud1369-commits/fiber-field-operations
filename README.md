@@ -2,6 +2,8 @@
 
 [فارسی](README.fa.md) · [Mobile screenshot](screens/mobile.png) · [Download demo](https://github.com/masoud1369-commits/fiber-field-operations/archive/HEAD.zip) · [Portfolio](https://github.com/masoud1369-commits/project-portfolio)
 
+[Live field application](https://fiber.datak.ir/) · For a walkthrough without signing in, open the independent demo in this repository.
+
 Visit the same building twice in the demo. Its history grows by two entries, but the coverage count can only grow by one.
 
 ![Demo: a fictional street map with eight building markers and a visit history panel](screens/desktop.png)
