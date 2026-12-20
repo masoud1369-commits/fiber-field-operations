@@ -1,6 +1,6 @@
 # Fiber · Building visits and field coverage
 
-[فارسی](README.fa.md) · [Mobile screenshot](screens/mobile.png) · [Download demo](https://github.com/masoud1369-commits/fiber-field-operations/archive/HEAD.zip) · [Portfolio](https://github.com/masoud1369-commits/project-portfolio)
+**[Live demo](https://masoud1369-commits.github.io/fiber-field-operations/)** · [فارسی](README.fa.md) · [Mobile screenshot](screens/mobile.png) · [Download demo](https://github.com/masoud1369-commits/fiber-field-operations/archive/HEAD.zip) · [Portfolio](https://github.com/masoud1369-commits/project-portfolio)
 
 [Live field application](https://fiber.datak.ir/) · For a walkthrough without signing in, open the independent demo in this repository.
 
