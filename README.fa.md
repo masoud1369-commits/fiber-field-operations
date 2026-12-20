@@ -1,6 +1,6 @@
 # فیبر | ثبت بازدید و پوشش محدوده‌های میدانی
 
-[English](README.md) · [نمای موبایل](screens/mobile.png) · [دانلود دمو](https://github.com/masoud1369-commits/fiber-field-operations/archive/HEAD.zip) · [سایر نمونه‌کارها](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
+**[دموی زنده](https://masoud1369-commits.github.io/fiber-field-operations/)** · [English](README.md) · [نمای موبایل](screens/mobile.png) · [دانلود دمو](https://github.com/masoud1369-commits/fiber-field-operations/archive/HEAD.zip) · [سایر نمونه‌کارها](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
 
 [سامانهٔ اصلی فروش فیبر](https://fiber.datak.ir/) · برای مشاهدهٔ فرایند بدون ورود، دموی این مخزن را باز کنید.
 
