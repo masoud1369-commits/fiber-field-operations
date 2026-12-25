@@ -2,6 +2,10 @@
 
 **[Live demo](https://masoud1369-commits.github.io/fiber-field-operations/)** · [فارسی](README.fa.md) · [Mobile screenshot](screens/mobile.png) · [Download demo](https://github.com/masoud1369-commits/fiber-field-operations/archive/HEAD.zip) · [Portfolio](https://github.com/masoud1369-commits/project-portfolio)
 
+**Angular · TypeScript** · [Angular visit desk](angular/main.ts)
+
+I built a companion desk with Angular signals. Select the western area, visit building 11 twice, then undo the last entry. The visit count changes twice; coverage increases once.
+
 [Live field application](https://fiber.datak.ir/) · For a walkthrough without signing in, open the independent demo in this repository.
 
 Visit the same building twice in the demo. Its history grows by two entries, but the coverage count can only grow by one.
@@ -37,3 +41,13 @@ Extract the ZIP and open [index.html](index.html) in a browser. The demo runs of
 [app.js](app.js) derives marker state and coverage from per-building histories. The demo uses a hand-drawn SVG and predefined zones in place of live map tiles, location services or customer addresses.
 
 [Browser logic](app.js) · [Styles](style.css) · [Masoud Moeini](https://github.com/masoud1369-commits)
+
+## Run the companion example
+
+Use Node.js 22.12+ and npm. The live map is the lightweight browser version. The Angular desk runs separately with eight fictional buildings and resets on refresh.
+
+```sh
+cd angular
+npm ci
+npm run dev
+```

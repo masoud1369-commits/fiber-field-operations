@@ -2,6 +2,10 @@
 
 **[دموی زنده](https://masoud1369-commits.github.io/fiber-field-operations/)** · [English](README.md) · [نمای موبایل](screens/mobile.png) · [دانلود دمو](https://github.com/masoud1369-commits/fiber-field-operations/archive/HEAD.zip) · [سایر نمونه‌کارها](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
 
+**Angular · TypeScript** · [Angular visit desk](angular/main.ts)
+
+برای این دمو یک پنل Angular با سیگنال‌ها ساختم. محدودهٔ غرب را انتخاب کنید، دو بار برای پلاک ۱۱ مراجعه ثبت کنید و آخری را برگردانید. هر مراجعه سابقه دارد ولی یک پلاک فقط یک بار در پوشش حساب می‌شود.
+
 [سامانهٔ اصلی فروش فیبر](https://fiber.datak.ir/) · برای مشاهدهٔ فرایند بدون ورود، دموی این مخزن را باز کنید.
 
 در دمو برای یک ساختمان دو مراجعه ثبت کنید. دو ردیف به سابقه اضافه می‌شود، اما حداکثر یک پلاک به پوشش منطقه اضافه خواهد شد.
@@ -37,3 +41,13 @@ flowchart LR
 [app.js](app.js) وضعیت نشانگرها و میزان پوشش را از سوابق هر پلاک استخراج می‌کند. نقشه یک طرح SVG با محدوده‌های فرضی است و به موقعیت دستگاه یا نشانی اشخاص نیازی ندارد.
 
 [کد مرورگر](app.js) · [شیوه‌نامه](style.css) · [مسعود معینی](https://github.com/masoud1369-commits)
+
+## اجرای نمونهٔ مستقل
+
+با Node.js نسخهٔ ۲۲٫۱۲ به بالا اجرا کنید. نقشهٔ آنلاین نسخهٔ سبک مرورگر است. پنل Angular جداگانه با هشت پلاک فرضی اجرا می‌شود و با تازه‌سازی به حالت اول برمی‌گردد.
+
+```sh
+cd angular
+npm ci
+npm run dev
+```
